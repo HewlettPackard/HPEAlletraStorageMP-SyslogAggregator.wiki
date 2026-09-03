@@ -1,0 +1,1 @@
+# This project has been deprecated as of 3rd September 2026 and will no longer be updated or supported. For an alternative solution see the [HPE Alletra Storage MP B10000 SIEM Integration Guide](https://www.hpe.com/psnow/doc/a50014762enw) which details the deployment and configuration of a Vector-based solution.
